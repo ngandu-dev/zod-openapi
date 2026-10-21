@@ -1,6 +1,6 @@
 {
   "name": "@ngandu-dev/zod-openapi",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "exports": {
     ".": {
       "import": {
@@ -78,7 +78,10 @@
     "picomatch": "^4.0.7",
     "postcss": "8.5.26",
     "rollup": "4.62.4",
-    "vite": "8.2.1"
+    "vite": "8.2.4",
+    "launch-editor": "^2.14.2",
+    "shell-quote": "^1.11.0",
+    "source-map-js": "^1.2.2"
   },
   "packageManager": "bun@1.3.14",
   "sideEffects": false
