@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.4
+
+### Patch Changes
+
+- Raise the `@asteasolutions/zod-to-openapi` minimum to 9.3.0 and the `openapi3-ts` minimum to 4.6.3, and update the locked dependency graph to resolve security advisories in Zod, Vite, Vitest, and semver.
+
 ## 2.0.3
 
 ### Patch Changes
